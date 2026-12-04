@@ -27,7 +27,7 @@
 ## Структура проекта
 
 PythonProject_OOP
-##### |── pyproject.toml # зависимости и настройки Poetry + pytest
+##### ├── pyproject.toml # зависимости и настройки Poetry + pytest
 ##### ├── .gitignore # исключения (venv, cache, coverage, pycache)
 ##### ├── README.md
 ##### ├── src/
