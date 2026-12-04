@@ -27,13 +27,13 @@
 ## Структура проекта
 
 PythonProject_OOP
-### |── pyproject.toml # зависимости и настройки Poetry + pytest
-### ├── .gitignore # исключения (venv, cache, coverage, pycache)
-### ├── README.md
-### ├── src/
-### │ └── main.py # классы Product и Category
-### └── tests/
-### └── test_main.py # тесты на инициализацию и счётчики
+#### |── pyproject.toml # зависимости и настройки Poetry + pytest
+#### ├── .gitignore # исключения (venv, cache, coverage, pycache)
+#### ├── README.md
+#### ├── src/
+#### │ └── main.py # классы Product и Category
+#### └── tests/
+#### └── test_main.py # тесты на инициализацию и счётчики
 
 ## Установка и запуск
 
