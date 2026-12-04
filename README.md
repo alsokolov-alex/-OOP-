@@ -12,8 +12,6 @@
 - изоляция тестов и проверка корректности состояний;
 - соблюдение стандартов качества кода (линтеры, форматтеры, покрытие).
 
-В дальнейшем это ядро можно использовать для любого интерфейса: веб‑сайт, CLI, Telegram‑бот и т. д.
-
 ## Функционал
 
 Реализованы следующие сущности:
@@ -28,14 +26,15 @@
 
 ## Структура проекта
 
-PythonProject_OOP/
-├── pyproject.toml # зависимости и настройки Poetry + pytest
-├── .gitignore # исключения (venv, cache, coverage, pycache)
-├── README.md
-├── src/
-│ └── main.py # классы Product и Category
-└── tests/
-└── test_main.py # тесты на инициализацию и счётчики
+###  PythonProject_OOP/
+
+##### ├── pyproject.toml # зависимости и настройки Poetry + pytest
+##### ├── .gitignore # исключения (venv, cache, coverage, pycache)
+##### ├── README.md
+##### ├── src/
+##### │ └── main.py # классы Product и Category
+##### └── tests/
+##### └── test_main.py # тесты на инициализацию и счётчики
 
 ## Установка и запуск
 
